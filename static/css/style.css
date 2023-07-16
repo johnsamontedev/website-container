@@ -1,0 +1,23 @@
+body{
+  font-family: Arial, Helvetica, sans-sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  background: #17202A;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin: 0;
+  padding: 0;
+}
+
+.container{
+    margin: auto;
+    overflow: hidden;
+    padding-top: 100px;
+}
+
+#logo{
+  background: url('../images/solarsystem.png') no-repeat center center;
+  min-height: 299px;
+  min-width: 545px;
+}
